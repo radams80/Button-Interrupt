@@ -1,0 +1,44 @@
+   5.917488500s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint: stale: changed "C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\src\\main.rs"
+   5.917528400s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint:           (vs) "C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\target\\riscv32imc-unknown-none-elf\\debug\\.fingerprint\\button-interrupt-83752473e3de8cd7\\dep-bin-button-interrupt"
+   5.917536000s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 13421524742, nanos: 691898800 } < FileTime { seconds: 13421526965, nanos: 575513300 }
+   5.925481600s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint: fingerprint dirty for button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt)/Check { test: false }/TargetInner { name: "button-interrupt", doc: true, ..: with_path("C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\src\\main.rs", Edition2021) }
+   5.925532900s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\target\\riscv32imc-unknown-none-elf\\debug\\.fingerprint\\button-interrupt-83752473e3de8cd7\\dep-bin-button-interrupt", reference_mtime: FileTime { seconds: 13421524742, nanos: 691898800 }, stale: "C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\src\\main.rs", stale_mtime: FileTime { seconds: 13421526965, nanos: 575513300 } }))
+   6.531485700s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint: fingerprint error for button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt)/Check { test: true }/TargetInner { name: "button-interrupt", doc: true, ..: with_path("C:\\Users\\robert.adams\\no_std-training\\intro\\button-interrupt\\src\\main.rs", Edition2021) }
+   6.531532600s  INFO prepare_target{force=false package_id=button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt) target="button-interrupt"}: cargo::core::compiler::fingerprint:     err: failed to read `C:\Users\robert.adams\no_std-training\intro\button-interrupt\target\riscv32imc-unknown-none-elf\debug\.fingerprint\button-interrupt-bafeb09acac51555\test-bin-button-interrupt`
+
+Caused by:
+    The system cannot find the file specified. (os error 2)
+
+Stack backtrace:
+   0: git_midx_writer_dump
+   1: git_midx_writer_dump
+   2: git_midx_writer_dump
+   3: git_midx_writer_dump
+   4: git_filter_source_repo
+   5: git_filter_source_repo
+   6: git_filter_source_repo
+   7: git_filter_source_repo
+   8: git_filter_source_repo
+   9: git_filter_source_repo
+  10: git_filter_source_repo
+  11: git_libgit2_prerelease
+  12: <unknown>
+  13: <unknown>
+  14: <unknown>
+  15: <unknown>
+  16: git_midx_writer_dump
+  17: git_filter_source_repo
+  18: git_midx_writer_dump
+  19: BaseThreadInitThunk
+  20: RtlUserThreadStart
+
+
+WARNING: use --release
+  We *strongly* recommend using release profile when building esp-hal.
+  The dev profile can potentially be one or more orders of magnitude
+  slower than release, and may cause issues with timing-senstive
+  peripherals and/or devices.
+
+    Checking button-interrupt v0.1.0 (C:\Users\robert.adams\no_std-training\intro\button-interrupt)
+error: could not compile `button-interrupt` (bin "button-interrupt" test) due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
